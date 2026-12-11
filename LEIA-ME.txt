@@ -1,0 +1,14 @@
+NOVIX IMAGENS
+
+Instalação no GitHub Pages:
+1. Extraia este ZIP.
+2. No repositório do seu site Novix, crie uma pasta chamada imagens.
+3. Envie o arquivo index.html para dentro dessa pasta.
+4. Salve/registre as alterações (commit).
+
+Endereço esperado:
+https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/imagens/
+
+Recursos: abrir imagem local, redimensionar, manter proporção ou preencher/cortar, girar 90/180/270 graus e exportar PNG/JPG/WEBP com ajuste de qualidade.
+
+Privacidade: o processamento ocorre no navegador; o arquivo não é enviado para servidor Novix. GIF animado é exportado como imagem estática.
